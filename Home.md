@@ -2,7 +2,18 @@
 
 ## **Pre-requisites for the project:**
 
+* a breadboard
+* jumper wires
+* an ESP8266 dev board (i.e. NodeMCU)
+* 3 buttons 
+* a SSD1306 or SH1106 OLED display with 128x64 pixels
+* patience
+* common sense
+* the ability to read and follow this tutorial carefully
+* also recommended: know how to read error messages and use google correctly
+
 **1. ESP8266 Based Board (tested on):**
+
 * NodeMCU  
 * Wemos D1 Mini (recommended)
 
@@ -15,19 +26,27 @@
 ![display](https://user-images.githubusercontent.com/109020327/185747290-eaa2d754-bc31-455a-99fc-cca21cc372f2.jpg)
 
 
-**3. Tactile Push Buttons**
-
-
 ## **Wiring & Circuit Diagram**
 
-### For Display and ESP8266 Board
+## For Display and ESP8266 Board
+
+### **Pin Connections**
+
 ![Screenshot from 2022-08-20 19-07-22](https://user-images.githubusercontent.com/109020327/185748703-8d8545f4-eaf3-4618-b66f-a8642e99d0df.png)
+
+### **Circuit Diagram**
 
 ![Screenshot from 2022-08-20 18-59-14](https://user-images.githubusercontent.com/109020327/185748483-cb345d04-d25f-4b7d-8ac8-ff6c6700f0ec.png)
 
 
-### Adding the Buttons
+
+## Adding the Buttons
+
+### **Pin Connections**
+
 ![Screenshot from 2022-08-20 19-27-00](https://user-images.githubusercontent.com/109020327/185749592-1fbd3fee-f331-4e09-94cc-94572b39ea2c.png)
+
+### **Circuit Diagram**
 
 ![Screenshot from 2022-08-20 19-22-31](https://user-images.githubusercontent.com/109020327/185749602-41a411c7-a2a8-4b39-86b5-c3ff6febe9b4.png)
 
@@ -92,22 +111,29 @@ Open
 settings for the Board: 
 
 * **If using a NodeMCU:**
-
+```
 Board: "DSTIKE Deauther"
-
 Upload Speed: "921600"
-
 Erase Flash: "only sketch"
-
 Deauther Config: "DSTIKE Deauther OLED V6"
-
+```
 
 * **If using a Wemos D1 Mini:**
-
+```
 Board: Wemos D1 Mini
-
 Upload speed: "921600"
-
 Erase Flash: "only sketch"
-
 Deauther Config: Hackheld Vega
+```
+## Flashing and Compiling
+
+1. Use the Compile Button on Arduino, to make sure that the code is running properly, without any issues.
+
+2. After the code has compiled, upload it to the board, and have patience. 
+
+3. after the code is done uploading, connect it to a power source, to power it up and boot device.
+
+## Voila! You've Successfully completed the Deauther Project!
+
+![R](https://user-images.githubusercontent.com/109020327/185782642-292c439f-419b-4c10-96c4-b77aff8c7308.gif)
+ 

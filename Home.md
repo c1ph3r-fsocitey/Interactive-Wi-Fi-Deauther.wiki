@@ -52,7 +52,7 @@
 
 ## Compiling the Code and Uploading it using Arduino IDE
 
-### Step 1: 
+### Step 1
 
 Download the latest version of Arduino IDE from the official website:
 

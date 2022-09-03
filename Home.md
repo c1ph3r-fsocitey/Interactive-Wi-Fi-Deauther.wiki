@@ -2,15 +2,15 @@
 
 ## **Pre-requisites for the project:**
 
-* a breadboard
-* jumper wires
-* an ESP8266 dev board (i.e. NodeMCU)
-* 3 buttons 
-* a SSD1306 or SH1106 OLED display with 128x64 pixels
-* patience
-* common sense
-* the ability to read and follow this tutorial carefully
-* also recommended: know how to read error messages and use google correctly
+* a breadboard,
+* jumper wires,
+* an ESP8266 dev board (i.e. NodeMCU),
+* 3 buttons,
+* a SSD1306 or SH1106 OLED display with 128x64 pixels,
+* patience,
+* common sense,
+* the ability to read and follow this tutorial carefully,
+* also recommended: know how to read error messages and use google correctly.
 
 **1. ESP8266 Based Board (tested on):**
 

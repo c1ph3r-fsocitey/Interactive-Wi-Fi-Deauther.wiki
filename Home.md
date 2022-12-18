@@ -38,7 +38,7 @@
 
 ![Screenshot from 2022-08-20 18-59-14](https://user-images.githubusercontent.com/109020327/185748483-cb345d04-d25f-4b7d-8ac8-ff6c6700f0ec.png)
 
-
+![without buttons](https://user-images.githubusercontent.com/109020327/208311104-cb32ebe8-0778-4210-9daf-c1ee7380bb7d.PNG)
 
 ## Adding the Buttons
 
@@ -49,6 +49,8 @@
 ### **Circuit Diagram**
 
 ![Screenshot from 2022-08-20 19-22-31](https://user-images.githubusercontent.com/109020327/185749602-41a411c7-a2a8-4b39-86b5-c3ff6febe9b4.png)
+
+![nodemcu with Oled](https://user-images.githubusercontent.com/109020327/208310360-b428963e-14e0-43b4-ad93-e9f11fda02fc.PNG)
 
 ## Compiling the Code and Uploading it using Arduino IDE
 

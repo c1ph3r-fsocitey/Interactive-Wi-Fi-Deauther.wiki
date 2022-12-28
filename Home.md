@@ -34,7 +34,7 @@
 
 ![Screenshot from 2022-08-20 19-07-22](https://user-images.githubusercontent.com/109020327/185748703-8d8545f4-eaf3-4618-b66f-a8642e99d0df.png)
 
-### **Circuit Diagram**
+## **Circuit Diagram**
 
 ### **For WeMos D1 Mini**
 ![Screenshot from 2022-08-20 18-59-14](https://user-images.githubusercontent.com/109020327/185748483-cb345d04-d25f-4b7d-8ac8-ff6c6700f0ec.png)

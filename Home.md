@@ -1,4 +1,4 @@
-# Welcome to the Interactive-Wi-Fi-Deauther- wiki!
+# Welcome to the Interactive-Wi-Fi-Deauther wiki!
 
 ## **Pre-requisites for the project:**
 

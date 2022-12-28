@@ -49,9 +49,13 @@
 
 ![Screenshot from 2022-08-20 19-27-00](https://user-images.githubusercontent.com/109020327/185749592-1fbd3fee-f331-4e09-94cc-94572b39ea2c.png)
 
-### **Circuit Diagram**
+## Circuit Diagram
+
+### **For WeMos D1 Mini**
 
 ![Screenshot from 2022-08-20 19-22-31](https://user-images.githubusercontent.com/109020327/185749602-41a411c7-a2a8-4b39-86b5-c3ff6febe9b4.png)
+
+### **For NodeMCU**
 
 ![nodemcu with Oled](https://user-images.githubusercontent.com/109020327/208310360-b428963e-14e0-43b4-ad93-e9f11fda02fc.PNG)
 
